@@ -1,8 +1,8 @@
 {
   "name": "ryze-meta-ad-library",
   "displayName": "Meta Ad Library by Ryze AI",
-  "version": "1.0.0",
-  "description": "Research competitors' public Facebook and Instagram ads in the Meta Ad Library: break down one brand, compare messages and offers across several, track which ads last, and write original creative briefs. Works from live searches through Ryze AI, with no ad account needed, or from your own screenshots and tables. The skills only read and never change your ads.",
+  "version": "1.0.1",
+  "description": "Meta Ad Library plugin for Claude by Ryze AI: competitor ads research for Facebook Ads and Instagram Ads. Run a competitor analysis, study ad creatives and hooks, map ad angles, find long-running ads and write original creative briefs. The Ryze AI Meta Ad Library MCP searches the public Facebook Ad Library by brand, domain or keyword, and you need no ad account. Use Ryze AI for ad research and new creative ideas. It only reads public ads and changes nothing.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"

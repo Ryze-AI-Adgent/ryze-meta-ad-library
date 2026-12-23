@@ -1,0 +1,32 @@
+{
+  "name": "ryze-meta-ad-library",
+  "displayName": "Meta Ad Library by Ryze AI",
+  "version": "1.0.0",
+  "description": "Research competitors' public Facebook and Instagram ads in the Meta Ad Library: break down one brand, compare messages and offers across several, track which ads last, and write original creative briefs. Works from live searches through Ryze AI, with no ad account needed, or from your own screenshots and tables. The skills only read and never change your ads.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-meta-ad-library",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-meta-ad-library",
+  "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
+  "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
+  "supportUrl": "https://help.get-ryze.ai/",
+  "documentationUrl": "https://github.com/Ryze-AI-Adgent/ryze-meta-ad-library#readme",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "meta-ad-library",
+    "competitor-ads",
+    "competitor-analysis",
+    "creative-brief",
+    "ad-research"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "ryze": {
+      "type": "http",
+      "url": "https://tools.get-ryze.ai/mcp"
+    }
+  }
+}

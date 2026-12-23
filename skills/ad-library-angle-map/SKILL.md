@@ -1,6 +1,6 @@
 ---
 name: ad-library-angle-map
-description: 'Competitor ad angles from the Meta Ad Library with Ryze AI: compare the messages, offers and hooks of two to five brands in Facebook Ads and Instagram Ads. Shows which angles everyone uses, which belong to one brand, and which were not seen. Use when asked "what angles do my competitors use", "compare competitor offers", "where can we stand out". For one brand in depth, use ad-library-competitor-teardown.'
+description: 'Competitor ad angles from the Meta Ad Library: compare the messages, offers and hooks of two to five brands in Facebook Ads and Instagram Ads. Shows which angles everyone uses, which belong to one brand, and which were not seen. Use when asked "what angles do my competitors use", "compare competitor offers", "where can we stand out". For one brand in depth, use ad-library-competitor-teardown.'
 ---
 
 # Competitor angle map

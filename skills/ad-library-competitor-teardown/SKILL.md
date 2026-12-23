@@ -1,6 +1,6 @@
 ---
 name: ad-library-competitor-teardown
-description: 'Competitor ads analysis from the Meta Ad Library with Ryze AI: break down a brand''s Facebook Ads and Instagram Ads by hook, format, offer, landing page and days running. Use when asked "what ads is this brand running", "break down this competitor''s ads", "show me their Facebook ads". For several competitors side by side, use ad-library-angle-map.'
+description: 'Competitor ads analysis from the Meta Ad Library: break down a brand''s Facebook Ads and Instagram Ads by hook, format, offer, landing page and days running. Use when asked "what ads is this brand running", "break down this competitor''s ads", "show me their Facebook ads". For several competitors side by side, use ad-library-angle-map.'
 ---
 
 # Competitor ad teardown

@@ -1,6 +1,6 @@
 ---
 name: ad-library-longevity-tracker
-description: 'Shows which Facebook and Instagram ads a competitor keeps running, which are new and which stopped, using the public Meta Ad Library. Works from one search today, or compares today with a table saved earlier. Use when asked "which competitor ads run the longest", "what did they launch this month", "what changed since last time". For messages and offers, use ad-library-competitor-teardown.'
+description: 'Long-running competitor ads from the Meta Ad Library with Ryze AI: see which Facebook and Instagram ads a competitor keeps running, which are new and which stopped. Works from one search today, or compares today with a table saved earlier. Use when asked "which competitor ads run the longest", "what did they launch this month", "what changed since last time". For messages and offers, use ad-library-competitor-teardown.'
 ---
 
 # Ad longevity tracker

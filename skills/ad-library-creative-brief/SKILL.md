@@ -1,6 +1,6 @@
 ---
 name: ad-library-creative-brief
-description: 'Turns patterns from competitors'' long-running Facebook and Instagram ads into three original ad briefs for the user''s own brand, with hooks, a storyboard, proof needed and a simple test plan. Reads the public Meta Ad Library. Use when asked "write a creative brief from competitor ads", "give me new ad ideas for Meta", "what should our next ad be". For research only, use ad-library-competitor-teardown.'
+description: 'Ad creative brief with Ryze AI: turn patterns from competitors'' long-running Facebook and Instagram ads in the Meta Ad Library into three original briefs with hooks and a storyboard. Reads the public Meta Ad Library. Use when asked "write a creative brief from competitor ads", "give me new ad ideas for Meta", "what should our next ad be". For research only, use ad-library-competitor-teardown.'
 ---
 
 # Creative brief from competitor ads

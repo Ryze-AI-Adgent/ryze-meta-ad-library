@@ -14,7 +14,7 @@
   "supportUrl": "https://help.get-ryze.ai/",
   "documentationUrl": "https://github.com/Ryze-AI-Adgent/ryze-meta-ad-library#readme",
   "license": "MIT",
-  "icon": "assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "meta-ad-library",
     "competitor-ads",

@@ -1,13 +1,13 @@
 {
   "name": "ryze-meta-ad-library",
   "displayName": "Meta Ad Library by Ryze AI",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Reads public ads from the Meta Ad Library for competitor research on Facebook Ads and Instagram Ads. Shows which ads a brand runs, their hooks, formats, offers and landing pages, how long each ad has been active and how several brands compare, and drafts original creative briefs. Search by brand, domain or keyword; no ad account is needed. Works through the Ryze AI MCP connector or with ads you paste. Read-only: it changes nothing.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
   },
-  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-meta-ad-library",
+  "homepage": "https://www.get-ryze.ai/?utm_source=plugin_directory&utm_medium=plugin&utm_campaign=ryze-meta-ad-library",
   "repository": "https://github.com/Ryze-AI-Adgent/ryze-meta-ad-library",
   "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
   "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
